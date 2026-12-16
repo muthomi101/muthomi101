@@ -1,8 +1,8 @@
 # Victor Muthomi
 
-**Senior Software Engineer · Backend Systems, Platform & Delivery**
+**Senior Software Engineer · Full-Stack, Backend & Platform**
 
-I build software around real business constraints—workforce scheduling, payments, marketplaces, and learning workflows. My approach is pragmatic: understand the invariant, choose the simplest design that protects it, and ship with tests and operational guardrails.
+I’m a pragmatic, well-rounded software engineer focused on solving real-world problems. I work across product thinking, frontend and backend implementation, data, testing, delivery, and operations—adapting to the problem rather than forcing it into one stack or specialty. The projects below are representative samples of my work, not the limits of the problems I can take on.
 
 ## Selected systems
 
@@ -16,6 +16,7 @@ I build software around real business constraints—workforce scheduling, paymen
 
 ## How I engineer
 
+- **Understand the problem before choosing the tool.** Start with users, constraints, and the behavior the system must guarantee.
 - **Model business rules explicitly.** Scheduling constraints, payment lifecycles, access boundaries, and account state are represented in code and tested at their decision points.
 - **Design for retries and concurrency.** The projects use deterministic generation, transactional state changes, idempotency keys, database locks, and publish/terminal-state protections where the domain calls for them.
 - **Keep architecture proportional to the problem.** Clear modules and contracts matter; extra layers and abstractions do not earn their keep by existing.
@@ -30,10 +31,6 @@ I also maintain a focused development environment: a Lua-based Neovim setup with
 ## Production mindset
 
 I build with production constraints in mind and document the safeguards present in each repository. CI, containers, and deployment configuration are useful evidence, but they do not by themselves prove production operation. Monitoring, backups and recovery, traffic behavior, security review, and operational ownership must be demonstrated in the deployed system too.
-
-## What I’m looking for
-
-Senior backend or platform engineering work where I can own meaningful problems from domain modeling through implementation, delivery, and operational quality.
 
 ## Contact
 
