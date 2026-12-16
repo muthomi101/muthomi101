@@ -1,30 +1,41 @@
 # Victor Muthomi
 
-Backend engineer building products where business rules and state transitions matter: workforce scheduling, payments, identity, and learner progress. I focus on making those rules explicit, testable, and operable—not just exposing endpoints.
+**Senior Software Engineer · Backend Systems, Platform & Delivery**
 
-## Selected work
+I build software around real business constraints—workforce scheduling, payments, marketplaces, and learning workflows. My approach is pragmatic: understand the invariant, choose the simplest design that protects it, and ship with tests and operational guardrails.
 
-| Project | Problem and engineering focus | Stack |
+## Selected systems
+
+| Project | What it does | Stack |
 | --- | --- | --- |
 | [RotaFlow](https://github.com/muthomi101/rotaflow-backend) | Multi-tenant workforce scheduling. Generates deterministic rosters against role coverage, availability, rest and consecutive-work constraints; carries fairness across periods and protects published schedules from later edits. | TypeScript, Express, Prisma, PostgreSQL |
-| [MoJobs](https://github.com/muthomi101/MoJobs-backend) | Localized jobs, gigs, advertising, and peer-to-peer commerce. Implements marketplace fees and M-Pesa payment flows with retry handling, callback deduplication, and guarded payment-state transitions. | Python, Django REST Framework, PostgreSQL, Safaricom Daraja |
-| [Alcodist Academy](https://github.com/muthomi101/academy-backend) | Learning and mentorship workflows: trainee registration, dated journals, trainer review, and account activation. Includes role-aware access, revocable JWTs, validation, and password-reset safeguards. | TypeScript, NestJS, MongoDB |
-| [Alcodist Hub](https://github.com/muthomi101/alcodist-hub-backend) · [web client](https://github.com/muthomi101/alcodist-hub-frontend) · [live site](https://alcodist-hub.vercel.app/) | A technical publishing platform for engineering articles and case studies, with author workflows, public reading, comments, and sharing. | Go, Gin, MongoDB; React, Vite |
-| [Portfolio](https://victormuthomi-omega.vercel.app/) · [source](https://github.com/muthomi101/victormuthomi) | Background, selected systems, and engineering focus. | Next.js, TypeScript, React |
+| [MoJobs](https://github.com/muthomi101/MoJobs-backend) | Localized jobs, gigs, advertising, and peer-to-peer commerce. Models marketplace fees and M-Pesa payment flows with retry handling, callback deduplication, and guarded payment-state transitions. | Python, Django REST Framework, PostgreSQL, Safaricom Daraja |
+| [Alcodist Academy](https://github.com/muthomi101/academy-backend) | Trainee learning journals and trainer oversight, with role-aware workflows, revocable JWTs, validated inputs, and password-reset safeguards. | TypeScript, NestJS, MongoDB |
+| [Alcodist Hub](https://github.com/muthomi101/alcodist-hub-backend) · [web client](https://github.com/muthomi101/alcodist-hub-frontend) · [live site](https://alcodist-hub.vercel.app/) | Technical publishing platform for engineering articles and case studies, with author workflows, public reading, comments, and sharing. | Go, Gin, MongoDB; React, Vite |
+| [Portfolio](https://victormuthomi-omega.vercel.app/) · [source](https://github.com/muthomi101/victormuthomi) | Background and selected work. | Next.js, TypeScript, React |
 
-## Engineering priorities
+## How I engineer
 
-- **Preserve domain invariants.** Scheduling is deterministic and refuses incomplete coverage; publishing locks historical schedules. Payments use idempotency keys, database transactions, and terminal-state guards to make retries and duplicate callbacks safer.
-- **Make authorization and data boundaries explicit.** Organization-scoped access, role-aware workflows, validated inputs, and revocable credentials are implemented at the API boundary rather than left to convention.
-- **Build for operation as well as development.** Across the projects, the repositories include combinations of database migrations, health/readiness endpoints, containerized environments, API specifications, and automated checks.
-- **Prefer evidence over labels.** I value small, reviewable domain models and tests around business rules over claims based on a framework or architecture diagram.
+- **Model business rules explicitly.** Scheduling constraints, payment lifecycles, access boundaries, and account state are represented in code and tested at their decision points.
+- **Design for retries and concurrency.** The projects use deterministic generation, transactional state changes, idempotency keys, database locks, and publish/terminal-state protections where the domain calls for them.
+- **Keep architecture proportional to the problem.** Clear modules and contracts matter; extra layers and abstractions do not earn their keep by existing.
+- **Treat delivery as part of the system.** I want a change to be verifiable, deployable, and diagnosable—not merely merged.
 
-## Production-readiness stance
+## CI, operations & developer tooling
 
-These projects show production-oriented engineering practices, but source code and CI configuration alone do not prove that a service is production-ready. Readiness also depends on the deployed environment, monitoring and alerting, backup and recovery, security review, traffic characteristics, and operational ownership. I keep those claims separate from what can be verified in a repository.
+The backend repositories include CI workflows with different levels of coverage. Examples include linting, formatting and type checks; database-backed integration tests and migration checks; dependency and secret scanning; Docker image builds and health/readiness smoke tests; and API-spec drift checks. The Go, NestJS, Django, and workforce-scheduling services each have automated build/test gates appropriate to their stacks.
 
-## Writing and contact
+I also maintain a focused development environment: a Lua-based Neovim setup with LSP, completion, diagnostics, formatting, testing, and Go debugging; plus OpenCode engineering guidance, review and triage commands, and database MCP helpers. My public [dotfiles](https://github.com/muthomi101/dotfiles) cover the editor, shell, terminal, and multiplexer setup.
 
-- [Alcodist Hub](https://alcodist-hub.vercel.app/) — technical articles, design documents, and engineering case studies
+## Production mindset
+
+I build with production constraints in mind and document the safeguards present in each repository. CI, containers, and deployment configuration are useful evidence, but they do not by themselves prove production operation. Monitoring, backups and recovery, traffic behavior, security review, and operational ownership must be demonstrated in the deployed system too.
+
+## What I’m looking for
+
+Senior backend or platform engineering work where I can own meaningful problems from domain modeling through implementation, delivery, and operational quality.
+
+## Contact
+
 - [Email](mailto:victormuthomi101@gmail.com)
 - Signal: `+254 710 210 258`
